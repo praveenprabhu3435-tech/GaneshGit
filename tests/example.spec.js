@@ -19,7 +19,7 @@ test('get started link', async ({ page }) => {
 });
 
 //praveen
-test('tle', async ({ page }) => {
+test('t', async ({ page }) => {
   await page.goto('https://playwright.dev/');
 
   // Expect a title "to contain" a substring.
